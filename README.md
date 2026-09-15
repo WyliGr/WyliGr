@@ -1,9 +1,12 @@
 ![Will's Banner](assets/banner.png)
 
 ## Who am I ?
-I'm **Wyliam**, a french developper, {Epietch} student and homelab enthusiast.
+I'm **Wyliam**, a french developper, {Epietch} student and Homelab enthusiast.
 I love making useful and useless tools by myself and discover new techs.
 
+## What's my main hobby ?
+I'm a big Homelab and Selfhosting enthusiast. I manage enterprise grade servers and services just for me. I love over-engineer solutions that could take a minute if I did it normally :) 
+
 ## What I work and worked on ?
-Just here under my README you will find the projects I'm the most proud of like Fontzy, a selhosted Google Fonts alternative.<br>
-**Currently** I'm working on my last school project : an Job applying plateform like *Indeed* oriented for developers. 
+I've been building some cool projects recently like Minuit, a cinema schedules aggregator or Tabbr, an opensource and selfhosted tricount alternative.
+Currently, I'm building **Klui**, an Internship-focused and Agent-friendly CRM to hel students like me optimize their internship applications !
